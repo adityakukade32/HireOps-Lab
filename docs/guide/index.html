@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playbook QA | HireOps Lab</title><link rel="stylesheet" href="../ui.css"><script type="module" src="app.js"></script></head><body class="guide">
+<header><nav><a href="../"><b>H</b> HireOps Lab</a><a href="../pulse/">FunnelLens</a><a class="selected" href="./">Playbook QA</a></nav></header>
+<main><div class="row"><div><div class="kicker">Playbook QA · Support operations</div><h1>Ticket resolution desk</h1><p>Find the right procedure, check its evidence and review the handoff.</p></div><span id="mode" class="pill">Local retrieval · No LLM</span></div>
+<div class="grid"><article class="stack"><div class="row"><h2>Incoming ticket</h2><span class="pill">Sandbox</span></div>
+<div id="examples" class="actions"><button>Tracking</button><button>Overspend</button><button>Billing</button><button>Unclear request</button></div>
+<form id="ticket" class="stack"><label>Issue description<textarea required maxlength="900" id="q">Our campaign received 420 clicks but zero applications. Is the tracking pixel broken?</textarea></label>
+<small>Use fictional tickets only. Exclude personal details and credentials.</small>
+<div class="actions"><button class="primary" id="run">Find procedure</button><button id="connect" type="button" hidden>Use Claude</button></div></form>
+<div id="notice" role="alert"></div>
+<div id="answer" class="stack" aria-live="polite"></div></article>
+<div class="stack"><article class="stack"><div class="row"><h2>Evidence</h2><small>Playbook v1</small></div><div id="evidence" class="stack"></div></article>
+<article class="stack"><h2>Retrieval tests</h2><p>Check routing and escalation against 18 labelled examples.</p><button id="eval">Run evaluation</button><div id="score" aria-live="polite"></div></article></div></div>
+<div id="results"></div>
+<details class="stack"><summary>Procedure library</summary><div id="library" class="stack"></div></details>
+<details class="stack"><summary>Human review log</summary><div id="log"></div></details>
+<footer></footer></main></body></html>
